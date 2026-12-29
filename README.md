@@ -56,3 +56,11 @@ Never upload `secrets.toml`.
   Each model has its own limit, which is why switching models helps.
 - On the free tier Google may use prompts to improve its products. Don't enter private information.
 - With many users, turn on billing in AI Studio. Set a budget alert first.
+
+
+
+
+<img width="975" height="825" alt="image" src="https://github.com/user-attachments/assets/d8f05602-35aa-4382-81af-c70db4ee9c2f" />
+
+<img width="1325" height="1027" alt="image" src="https://github.com/user-attachments/assets/eef6cad6-3b14-468d-8b78-3492de071e77" />
+
