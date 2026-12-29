@@ -1,0 +1,9 @@
+[theme]
+base = "light"
+primaryColor = "#3446C8"
+backgroundColor = "#F4F6FC"
+secondaryBackgroundColor = "#E6E9F8"
+textColor = "#17203A"
+baseRadius = "0.5rem"
+font = "Source Sans 3:https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600;700"
+headingFont = "Newsreader:https://fonts.googleapis.com/css2?family=Newsreader:wght@500;700"
